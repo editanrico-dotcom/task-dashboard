@@ -1,3 +1,4 @@
+import { supabase } from './supabase'
 import { useState, useEffect } from "react";
 import { PieChart, Pie, Cell, Tooltip } from "recharts";
 
